@@ -1,0 +1,1 @@
+This page aims to explain architecture of AWIVE project
